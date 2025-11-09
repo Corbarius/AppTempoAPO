@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">AppTempoAPO</string>
+
+    <!-- Menus and Buttons -->
+    <string name="scan_qrcode">Escanear QR Code</string>
+    <string name="about">Sobre</string>
+    <string name="action_settings">Configurações</string>
+
+    <!-- Content Descriptions -->
+    <string name="weather_icon">Ícone do clima</string>
+
+</resources>
